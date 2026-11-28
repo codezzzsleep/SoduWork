@@ -1,4 +1,4 @@
-/* Read-only prototype for #1521. Not wired into the production approval card.
+/* Read-only example for #1521. Not wired into the production approval card.
    The caller supplies its current approval and the existing authorized context. */
 (function (global) {
   'use strict';

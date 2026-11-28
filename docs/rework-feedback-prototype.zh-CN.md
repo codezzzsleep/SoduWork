@@ -4,7 +4,7 @@
 
 这个评审分支演示 [#1521](https://github.com/mdiri-ai/SoduWork/issues/1521) 中范围明确的界面提议：验收人退回报告时提出两项修改，收到下一版固定交付后，需要在同一处对照两条原始意见。新版可能只改好了其中一项。
 
-`client/components/panels/task-rework-comparison.js` 是独立、只读的展示辅助模块，生产页面没有加载它，现有审批卡也没有调用它。在仓库根目录执行以下检查：
+`client/examples/rework-feedback-comparison.js` 是独立、只读的展示示例，生产页面没有加载它，现有审批卡也没有调用它。在仓库根目录执行以下检查：
 
 ```sh
 node --test client/tests/task-rework-comparison.test.cjs

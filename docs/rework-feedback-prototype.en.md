@@ -4,7 +4,7 @@
 
 This review branch demonstrates the bounded UI proposal in [#1521](https://github.com/mdiri-ai/SoduWork/issues/1521). A reviewer who returned a report with two requested changes needs to compare both original notes with the next fixed delivery. A later version can address only one of those changes.
 
-`client/components/panels/task-rework-comparison.js` is a standalone, read-only rendering helper. It is not loaded by a production page or called by the existing approval card. Run its checks from the repository root:
+`client/examples/rework-feedback-comparison.js` is a standalone, read-only rendering example. It is not loaded by a production page or called by the existing approval card. Run its checks from the repository root:
 
 ```sh
 node --test client/tests/task-rework-comparison.test.cjs

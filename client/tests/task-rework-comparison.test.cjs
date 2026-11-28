@@ -1,6 +1,6 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict');
-const {html}=require('../components/panels/task-rework-comparison.js');
+const {html}=require('../examples/rework-feedback-comparison.js');
 function fixture(){
   const approval={id:'review-v2',action:'review',artifactVersionId:'delivery-v2'};
   const context={task:{id:'task'},approvalId:'review-v2',artifactVersionId:'delivery-v2',
